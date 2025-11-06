@@ -1,0 +1,1 @@
+# 25.Proje-Belirtilmemis-Sirket-Tableau-ile-Veri-Gorsellestirme
